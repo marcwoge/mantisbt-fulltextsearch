@@ -19,5 +19,5 @@ will be published together with the release notes.
 
 - The Docker setup in this repository is a **local test sandbox** only. Its ports
   are bound to `127.0.0.1`; credentials come from a local, git-ignored `.env`.
-- Run the plugin on a supported MantisBT release (currently **2.28.4 or newer**,
+- Run the plugin on a supported MantisBT release (currently **2.29.0 or newer**,
   which fixes CVE-2026-47156) and a PHP version with security support.
